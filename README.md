@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Mohammad Javad Soleymani Fard — Front-End Chapter Lead" width="100%">
+  <img src="assets/banner-v2.svg" alt="Mohammad Javad Soleymani Fard — Front-End Chapter Lead" width="100%">
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/highlights.svg" alt="33+ systems in production · 7+ years front-end engineering · 5 npm packages · 8 protocols in Chapar" width="100%">
+  <img src="assets/highlights-v2.svg" alt="33+ systems in production · 7+ years front-end engineering · 5 npm packages · 8 protocols in Chapar" width="100%">
 </p>
 
 ## What I do
@@ -24,8 +24,8 @@
 ## Featured work
 
 <p align="center">
-  <a href="https://github.com/MJavadSF/chapar-studio"><img src="assets/card-chapar.svg" alt="Chapar — the private, offline API client" width="49%"></a>
-  <a href="https://github.com/MJavadSF/mTask-app"><img src="assets/card-mtask.svg" alt="mTask — cross-platform task manager" width="49%"></a>
+  <a href="https://github.com/MJavadSF/chapar-studio"><img src="assets/card-chapar-v2.svg" alt="Chapar — the private, offline API client" width="49%"></a>
+  <a href="https://github.com/MJavadSF/mTask-app"><img src="assets/card-mtask-v2.svg" alt="mTask — cross-platform task manager" width="49%"></a>
 </p>
 
 **[Chapar](https://github.com/MJavadSF/chapar-studio)** — a private, offline desktop API client for REST, GraphQL, gRPC, WebSocket/Socket.IO, MQTT, STOMP and MCP, with visual flows, load testing, self-hosted team workspaces and documentation that writes itself. No account; your data stays on your computer.
