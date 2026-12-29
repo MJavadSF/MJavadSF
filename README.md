@@ -13,9 +13,26 @@
   <img src="assets/highlights-v3.svg" alt="33+ systems in production · 10+ years building software · 5 npm packages · 13 API protocols in Chapar" width="100%">
 </p>
 
+## Stack
+
+<p align="center">
+  <img alt="TypeScript, React, Next.js, Electron, Node.js, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=ts,react,nextjs,electron,nodejs,git,github,vscode&perline=8">
+</p>
+
+<p align="center">
+  <img alt="React Native" src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white">
+  <img alt="Sass" src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white">
+  <img alt="Biome" src="https://img.shields.io/badge/Biome-60A5FA?style=for-the-badge&logo=biome&logoColor=white">
+  <img alt="Vitest" src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white">
+  <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white">
+  <img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white">
+</p>
+
+
 ## About
 
-I'm a **Front-End Chapter Lead** with **10+ years** of building software. By day I lead front-end architecture across a **33+ system** React / Next.js / TypeScript platform — design system, shared tooling, and the architectural decisions that keep it fast and coherent. In the open, I build **Chapar** and publish TypeScript libraries on npm under [`@code-plate`](https://www.npmjs.com/~code-plate).
+I'm a **software engineer** with **10+ years** of building software, including leading front-end chapters and architecture across a **33+ system** React / Next.js / TypeScript platform — design system, shared tooling, and the architectural decisions that keep it fast and coherent. In the open, I build **Chapar** and publish TypeScript libraries on npm under [`@code-plate`](https://www.npmjs.com/~code-plate).
 
 ## Flagship project
 
@@ -54,32 +71,35 @@ I'm a **Front-End Chapter Lead** with **10+ years** of building software. By day
 
 | Period | Role | Where |
 | --- | --- | --- |
-| **2023 — present** | **Front-End Chapter Lead** | Fardap — architecture and technical direction for the mResalat platform |
-| **2020 — 2023** | Front-End Web Developer | Fardap — React and Next.js product development |
-| **2019 — 2020** | Mobile Application Developer | Fardap — Kotlin / Android |
+| **Mar 2025 — present** | **Frontend Web Developer** | Fardap · React, Next.js, TypeScript |
+| **Sep 2023 — present** | Mobile Developer | Fardap · React Native, TypeScript |
+| **May 2021 — Mar 2025** | **Front-End Chapter Lead** | Fardap · React, Next.js, TypeScript, Tailwind CSS |
+| **Mar 2020 — May 2021** | Frontend Web Developer | Fardap · React, Next.js, TypeScript |
+| **Aug 2019 — Mar 2025** | Front-End Chapter Lead | Rayafaza Co. · Next.js, React, TypeScript, Sass, Less |
+| **Apr 2020 — Aug 2020** | Front-End Developer | Basalam · Next.js, React |
+| **Mar 2019 — Aug 2019** | UI/UX Designer | Rayafaza Co. · Photoshop, Illustrator |
+| **Sep 2017 — Mar 2019** | Frontend Web Developer | Rayafaza Co. · HTML5, CSS |
+| **Jan 2018 — Jan 2024** | Freelance Web Developer | Self-employed · HTML, CSS, JavaScript, WordPress |
+| **Feb 2016 — Feb 2019** | Web Designer (part-time) | Pishro · Web design, WordPress |
+| **Mar 2015 — Feb 2016** | Web Designer | Atra · Web design, WordPress |
 
-## Stack
+## Selected projects
 
-<p align="center">
-  <img alt="TypeScript, React, Next.js, Electron, Node.js, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=ts,react,nextjs,electron,nodejs,git,github,vscode&perline=8">
-</p>
+| Project | Period | What it is |
+| --- | --- | --- |
+| **PSYA** | 2023 — present | Psychological screening and youth-assessment platform for psychologists, educators and healthcare professionals — front-end at Fardap |
+| **Resan** | 2021 — 2025 | Logistics and transportation management platform — shipment tracking, order management, real-time driver communication |
+| **Ayeh** | 2020 — 2025 | Fardap platform project |
+| **Basalam** | 2020 | Front-end of the Basalam web application, built with the design team |
 
-<p align="center">
-  <img alt="Biome" src="https://img.shields.io/badge/Biome-60A5FA?style=for-the-badge&logo=biome&logoColor=white">
-  <img alt="Vitest" src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white">
-  <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white">
-  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white">
-</p>
+## Education & certification
 
-## Contribution activity
-
-<p align="center">
-  <img alt="GitHub contribution graph" src="https://ghchart.rshah.org/023e8a/MJavadSF" width="100%">
-</p>
+- **Islamic Azad University** — Bachelor's degree, Computer Software Engineering (2013–2017)
+- **Programming in C#** — SoloLearn certification (2017)
 
 ---
 
 <p align="center">
-  <b>Currently:</b> leading front-end architecture across a 33+ system Next.js platform, and shipping Chapar in the open.<br>
+  <b>Currently:</b> building front-end platforms at Fardap, and shipping Chapar in the open.<br>
   <sub>Also building <a href="https://github.com/MJavadSF/mTask-app">mTask</a>, a cross-platform task manager.</sub>
 </p>
