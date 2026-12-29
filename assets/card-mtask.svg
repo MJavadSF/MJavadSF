@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="210" viewBox="0 0 580 210" role="img" aria-label="mTask — cross-platform task manager">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2545"/><stop offset="1" stop-color="#136f63"/>
+    </linearGradient>
+    <style>
+      .t { font: 700 34px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #fff; }
+      .d { font: 400 18px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #d8f3dc; }
+      .m { font: 600 15px Consolas, monospace; fill: #b7e4c7; }
+    </style>
+  </defs>
+  <rect width="580" height="210" rx="18" fill="url(#g)"/>
+  <g stroke="#95d5b2" stroke-opacity="0.7" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="468" y="34" width="72" height="72" rx="14"/>
+    <path d="M486 70 l14 14 l26 -30"/>
+  </g>
+  <text x="36" y="62" class="t">mTask</text>
+  <text x="36" y="96" class="d">A cross-platform task manager.</text>
+  <text x="36" y="124" class="d">Windows · macOS · Android</text>
+  <text x="36" y="168" class="m">plan · focus · done</text>
+</svg>
