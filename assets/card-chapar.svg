@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="210" viewBox="0 0 580 210" role="img" aria-label="Chapar — private offline API client">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#023e8a"/><stop offset="1" stop-color="#0096c7"/>
+    </linearGradient>
+    <style>
+      .t { font: 700 34px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #fff; }
+      .d { font: 400 18px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #caf0f8; }
+      .m { font: 600 15px Consolas, monospace; fill: #ade8f4; }
+    </style>
+  </defs>
+  <rect width="580" height="210" rx="18" fill="url(#g)"/>
+  <circle cx="512" cy="42" r="70" fill="#48cae4" fill-opacity="0.25"/>
+  <text x="36" y="62" class="t">Chapar</text>
+  <text x="36" y="96" class="d">The private, offline API client.</text>
+  <text x="36" y="124" class="d">REST · GraphQL · gRPC · WebSocket · MQTT · MCP</text>
+  <text x="36" y="168" class="m">flows · load testing · self-hosted teams · no account</text>
+</svg>
