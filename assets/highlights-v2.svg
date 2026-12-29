@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Highlights: 33 plus systems, 7 years, 5 npm packages, 8 protocols in Chapar">
+  <defs>
+    <style>
+      .num { font: 800 44px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #023e8a; }
+      .lbl { font: 600 16px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #4361ee; letter-spacing: 1.5px; }
+      .card { fill: #eaf6fb; stroke: #bde0fe; }
+    </style>
+  </defs>
+  <g text-anchor="middle">
+    <rect class="card" x="8" y="10" width="282" height="130" rx="16" stroke-width="1.5"/>
+    <text class="num" x="149" y="78">33+</text>
+    <text class="lbl" x="149" y="112">SYSTEMS IN PRODUCTION</text>
+
+    <rect class="card" x="306" y="10" width="282" height="130" rx="16" stroke-width="1.5"/>
+    <text class="num" x="447" y="78">7+ yrs</text>
+    <text class="lbl" x="447" y="112">FRONT-END ENGINEERING</text>
+
+    <rect class="card" x="604" y="10" width="282" height="130" rx="16" stroke-width="1.5"/>
+    <text class="num" x="745" y="78">5</text>
+    <text class="lbl" x="745" y="112">NPM PACKAGES PUBLISHED</text>
+
+    <rect class="card" x="902" y="10" width="290" height="130" rx="16" stroke-width="1.5"/>
+    <text class="num" x="1047" y="78">8</text>
+    <text class="lbl" x="1047" y="112">PROTOCOLS IN CHAPAR</text>
+  </g>
+</svg>
