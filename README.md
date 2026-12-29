@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-v2.svg" alt="Mohammad Javad Soleymani Fard — Front-End Chapter Lead" width="100%">
+  <img src="assets/banner-v3.svg" alt="Mohammad Javad Soleymani Fard — Front-End Chapter Lead" width="100%">
 </p>
 
 <p align="center">
@@ -10,27 +10,35 @@
 </p>
 
 <p align="center">
-  <img src="assets/highlights-v2.svg" alt="33+ systems in production · 7+ years front-end engineering · 5 npm packages · 8 protocols in Chapar" width="100%">
+  <img src="assets/highlights-v3.svg" alt="33+ systems in production · 10+ years building software · 5 npm packages · 13 API protocols in Chapar" width="100%">
 </p>
+
+## About
+
+I'm a **Front-End Chapter Lead** with **10+ years** of building software. By day I lead front-end architecture across a **33+ system** React / Next.js / TypeScript platform — design system, shared tooling, and the architectural decisions that keep it fast and coherent. In the open, I build **Chapar** and publish TypeScript libraries on npm under [`@code-plate`](https://www.npmjs.com/~code-plate).
+
+## Flagship project
+
+<p align="center">
+  <a href="https://github.com/MJavadSF/chapar-studio"><img src="assets/hero-chapar.svg" alt="Chapar — the private, offline API client" width="100%"></a>
+</p>
+
+**[Chapar](https://github.com/MJavadSF/chapar-studio)** is a private, offline desktop API client that also **tests, load-tests and explains** your API:
+
+- **13 protocols** — REST, GraphQL, SOAP, JSON-RPC, gRPC, gRPC-Web, WebSocket, Socket.IO, Server-Sent Events, MQTT, STOMP, SignalR and MCP
+- **Visual flows** — design request flows on a canvas, simulate them, then run them for real
+- **Load testing** — constant / ramp / stress / spike / soak patterns with live p50 · p95 · p99
+- **Docs that write themselves** — per-collection documentation, exportable as web page, PDF or Word
+- **Self-hosted teams** — Chapar Server workspaces on your own network; secrets read at send time from env, 1Password, Bitwarden or Vault
+- **No account, no cloud** — free for Windows, macOS and Linux, your data stays on your computer
 
 ## What I do
 
 |  |  |
 | --- | --- |
-| **🏗️ Platform architecture** | Leading front-end across a **33+ system** Next.js platform — design system, shared tooling, and the architectural calls that keep it coherent. |
-| **🛠️ Developer tools** | Building **Chapar**, a private offline API client, plus open-source TypeScript libraries published on npm under `@code-plate`. |
-| **⚡ Performance & quality** | Fast, maintainable interfaces: React Compiler, Turbopack, Biome, Vitest and Playwright in the daily workflow. |
-
-## Featured work
-
-<p align="center">
-  <a href="https://github.com/MJavadSF/chapar-studio"><img src="assets/card-chapar-v2.svg" alt="Chapar — the private, offline API client" width="49%"></a>
-  <a href="https://github.com/MJavadSF/mTask-app"><img src="assets/card-mtask-v2.svg" alt="mTask — cross-platform task manager" width="49%"></a>
-</p>
-
-**[Chapar](https://github.com/MJavadSF/chapar-studio)** — a private, offline desktop API client for REST, GraphQL, gRPC, WebSocket/Socket.IO, MQTT, STOMP and MCP, with visual flows, load testing, self-hosted team workspaces and documentation that writes itself. No account; your data stays on your computer.
-
-**[mTask](https://github.com/MJavadSF/mTask-app)** — a cross-platform task manager for Windows, macOS and Android.
+| **🏗️ Platform architecture** | Front-end leadership across a 33+ system Next.js platform — design system, monorepo tooling, performance budgets. |
+| **🛠️ Developer tools** | Desktop apps with Electron, CLIs and libraries that remove friction from other developers' days. |
+| **⚡ Performance & quality** | React Compiler, Turbopack, Biome, Vitest and Playwright as everyday workflow, not afterthoughts. |
 
 ## Open-source packages
 
@@ -52,17 +60,26 @@
 
 ## Stack
 
-<p>
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white">
-  <img alt="Electron" src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
+<p align="center">
+  <img alt="TypeScript, React, Next.js, Electron, Node.js, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=ts,react,nextjs,electron,nodejs,git,github,vscode&perline=8">
+</p>
+
+<p align="center">
   <img alt="Biome" src="https://img.shields.io/badge/Biome-60A5FA?style=for-the-badge&logo=biome&logoColor=white">
   <img alt="Vitest" src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white">
   <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white">
 </p>
 
-## Currently
+## Contribution activity
 
-Leading front-end architecture across a 33+ system Next.js platform, and shipping Chapar in the open.
+<p align="center">
+  <img alt="GitHub contribution graph" src="https://ghchart.rshah.org/023e8a/MJavadSF" width="100%">
+</p>
+
+---
+
+<p align="center">
+  <b>Currently:</b> leading front-end architecture across a 33+ system Next.js platform, and shipping Chapar in the open.<br>
+  <sub>Also building <a href="https://github.com/MJavadSF/mTask-app">mTask</a>, a cross-platform task manager.</sub>
+</p>
