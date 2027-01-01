@@ -1,15 +1,11 @@
 <p>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/name-narrow-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/name-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg">
-  <img src="assets/name-light.svg" width="100%" alt="محمدجواد سلیمانی‌فرد, my name in Persian, set in square Kufic brickwork">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/nameplate-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/nameplate-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/nameplate-dark.svg">
+  <img src="assets/nameplate-light.svg" width="100%" alt="Mohammad Javad Soleymani Fard, lettered in glazed brick">
 </picture>
 </p>
-
-<p><sub>My name in square Kufic, the lettering Iranian masons have been laying in brick for centuries. Pixel art, more or less.</sub></p>
-
-# Mohammad Javad Soleymani Fard
 
 I'm a front-end engineer in Tehran. I build web platforms with React, Next.js and TypeScript at Fardap, where I led the front-end chapter from 2021 to 2025. The rest of my time goes into desktop apps and npm packages, mostly for other developers.
 
