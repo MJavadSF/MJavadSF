@@ -7,7 +7,7 @@
 </picture>
 </p>
 
-I'm a front-end engineer in Tehran. I build web platforms with React, Next.js and TypeScript at Fardap, where I led the front-end chapter from 2021 to 2025. The rest of my time goes into desktop apps and npm packages, mostly for other developers.
+I'm a front-end engineer in Tehran. I build web platforms with React, Next.js and TypeScript at Fardap, where I led the front-end chapter from 2023 to 2024. The rest of my time goes into desktop apps and npm packages, mostly for other developers.
 
 You can find me on [LinkedIn](https://www.linkedin.com/in/mjavadsf), [npm](https://www.npmjs.com/~code-plate) and [X](https://x.com/Mjavadsf).
 
@@ -78,18 +78,15 @@ A Next.js route handler that serves local images safely, with caching and stream
 | When | Role | Where |
 | --- | --- | --- |
 | Mar 2025 to now | Front-end web developer | Fardap |
-| Sep 2023 to now | Mobile developer, React Native | Fardap |
-| May 2021 to Mar 2025 | Front-end chapter lead | Fardap |
-| Mar 2020 to May 2021 | Front-end web developer | Fardap |
-| Aug 2019 to Mar 2025 | Front-end chapter lead | Rayafaza |
-| Apr 2020 to Aug 2020 | Front-end developer | Basalam |
-| Mar 2019 to Aug 2019 | UI/UX designer | Rayafaza |
-| Sep 2017 to Mar 2019 | Front-end web developer | Rayafaza |
-| Jan 2018 to Jan 2024 | Freelance web developer | Self-employed |
-| Feb 2016 to Feb 2019 | Web designer, part-time | Pishro |
-| Mar 2015 to Feb 2016 | Web designer | Atra |
+| Mar 2024 to Mar 2025 | Mobile application developer | Fardap |
+| Apr 2023 to Sep 2024 | Front-end chapter lead | Fardap |
+| Nov 2021 to Sep 2024 | Front-end chapter lead | Rayafaza |
+| Oct 2019 to Aug 2023 | Front-end developer | Rayafaza |
+| Aug 2019 to Jan 2023 | UI/UX designer | Rayafaza |
+| Dec 2020 to Mar 2021 | Web developer | Basalam |
+| Mar 2013 to Sep 2021 | Co-founder | appyab |
 
-Bachelor's degree in computer software engineering, Islamic Azad University, 2013 to 2017.
+I studied software technology engineering at Islamic Azad University, Qom (2015 to 2018), and computer software engineering at Sama (2013 to 2015).
 
 </details>
 
