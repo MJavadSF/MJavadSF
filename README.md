@@ -1,105 +1,100 @@
-<p align="center">
-  <img src="assets/banner-v3.svg" alt="Mohammad Javad Soleymani Fard — Front-End Chapter Lead" width="100%">
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/name-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/name-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg">
+  <img src="assets/name-light.svg" width="100%" alt="محمدجواد سلیمانی‌فرد, my name in Persian, set in square Kufic brickwork">
+</picture>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mjavadsf"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-mjavadsf-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.npmjs.com/~code-plate"><img alt="npm" src="https://img.shields.io/badge/npm-code--plate-CB3837?style=for-the-badge&logo=npm&logoColor=white"></a>
-  <a href="https://github.com/MJavadSF/chapar-studio/releases/latest"><img alt="Chapar download" src="https://img.shields.io/github/v/release/MJavadSF/chapar-studio?label=Chapar&color=023e8a&style=for-the-badge"></a>
-  <a href="https://github.com/MJavadSF?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/MJavadSF?label=Followers&color=24292f&style=for-the-badge&logo=github"></a>
+<p><sub>My name in square Kufic, the lettering Iranian masons have been laying in brick for centuries. Pixel art, more or less.</sub></p>
+
+# Mohammad Javad Soleymani Fard
+
+I'm a front-end engineer in Tehran. I build web platforms with React, Next.js and TypeScript at Fardap, where I led the front-end chapter from 2021 to 2025. The rest of my time goes into desktop apps and npm packages, mostly for other developers.
+
+You can find me on [LinkedIn](https://www.linkedin.com/in/mjavadsf), [npm](https://www.npmjs.com/~code-plate) and [X](https://x.com/Mjavadsf).
+
+## Chapar
+
+<p>
+<a href="https://github.com/MJavadSF/chapar-studio">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/chapar-dark.png">
+    <img src="assets/chapar-light.png" width="100%" alt="Chapar: a pixel-art chess knight carries an envelope toward a data center built like a caravanserai, stamped 200 OK">
+  </picture>
+</a>
 </p>
 
-<p align="center">
-  <img src="assets/highlights-v3.svg" alt="33+ systems in production · 10+ years building software · 5 npm packages · 13 API protocols in Chapar" width="100%">
-</p>
+An API client that keeps your requests on your own computer. It's free, needs no account, and runs on Windows, macOS and Linux.
 
-## Stack
+It sends REST, GraphQL, SOAP, gRPC, WebSocket, MQTT, MCP and more. It also tests your API, load-tests it, chains requests into visual flows, and writes the docs.
 
-<p align="center">
-  <img alt="TypeScript, React, Next.js, Electron, Node.js, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=ts,react,nextjs,electron,nodejs,git,github,vscode&perline=8">
-</p>
+**[Download Chapar](https://github.com/MJavadSF/chapar-studio/releases/latest)** or [see what it does](https://github.com/MJavadSF/chapar-studio).
 
-<p align="center">
-  <img alt="React Native" src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white">
-  <img alt="Sass" src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white">
-  <img alt="Biome" src="https://img.shields.io/badge/Biome-60A5FA?style=for-the-badge&logo=biome&logoColor=white">
-  <img alt="Vitest" src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white">
-  <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white">
-  <img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white">
-</p>
+## mTask
 
+<a href="https://github.com/MJavadSF/mTask-app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mtask-dark.png">
+    <img src="assets/mtask-light.png" width="460" align="right" alt="The Today page in mTask, with the day's timeline, tasks and a running timer">
+  </picture>
+</a>
 
-## About
+A task manager and time tracker in Persian, built around the Jalali calendar. Write the task, start the timer, and at the end of the month you know where your time went.
 
-I'm a **software engineer** with **10+ years** of building software, including leading front-end chapters and architecture across a **33+ system** React / Next.js / TypeScript platform — design system, shared tooling, and the architectural decisions that keep it fast and coherent. In the open, I build **Chapar** and publish TypeScript libraries on npm under [`@code-plate`](https://www.npmjs.com/~code-plate).
+It runs on Windows, macOS and Android, and can sync through your own GitHub account.
 
-## Flagship project
+**[Download mTask](https://github.com/MJavadSF/mTask-app/releases/latest)**
 
-<p align="center">
-  <a href="https://github.com/MJavadSF/chapar-studio"><img src="assets/hero-chapar.svg" alt="Chapar — the private, offline API client" width="100%"></a>
-</p>
+<br clear="both">
 
-**[Chapar](https://github.com/MJavadSF/chapar-studio)** is a private, offline desktop API client that also **tests, load-tests and explains** your API:
+## Libraries
 
-- **13 protocols** — REST, GraphQL, SOAP, JSON-RPC, gRPC, gRPC-Web, WebSocket, Socket.IO, Server-Sent Events, MQTT, STOMP, SignalR and MCP
-- **Visual flows** — design request flows on a canvas, simulate them, then run them for real
-- **Load testing** — constant / ramp / stress / spike / soak patterns with live p50 · p95 · p99
-- **Docs that write themselves** — per-collection documentation, exportable as web page, PDF or Word
-- **Self-hosted teams** — Chapar Server workspaces on your own network; secrets read at send time from env, 1Password, Bitwarden or Vault
-- **No account, no cloud** — free for Windows, macOS and Linux, your data stays on your computer
+<a href="https://mjavadsf.github.io/Iran-Cities/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/iran-dark.svg">
+    <img src="assets/iran-light.svg" width="380" align="right" alt="Map of Iran made of bricks, colored where there are cities, with Tehran highlighted">
+  </picture>
+</a>
 
-## What I do
+**[CacheCraft](https://github.com/MJavadSF/CacheCraft)**<br>
+A browser cache on IndexedDB or OPFS that stays in sync across tabs, encrypts what it stores, and plugs into React, Vue and Svelte.
 
-|  |  |
-| --- | --- |
-| **🏗️ Platform architecture** | Front-end leadership across a 33+ system Next.js platform — design system, monorepo tooling, performance budgets. |
-| **🛠️ Developer tools** | Desktop apps with Electron, CLIs and libraries that remove friction from other developers' days. |
-| **⚡ Performance & quality** | React Compiler, Turbopack, Biome, Vitest and Playwright as everyday workflow, not afterthoughts. |
+**[got-api-engine](https://github.com/MJavadSF/got-api-engine)**<br>
+An HTTP engine for Node.js and Next.js with typed endpoints, retries, circuit breakers and caching. Chapar runs on it.
 
-## Open-source packages
+**[Iran Cities](https://github.com/MJavadSF/Iran-Cities)**<br>
+All 31 provinces and 1,252 cities of Iran, with search that understands Persian typing. The map here is drawn from its data.
 
-| Package | Version | What it does |
+**[network-guard-engine](https://github.com/MJavadSF/network-guard-engine)**<br>
+Tells your app when the connection is offline, slow, or stuck behind a captive portal.
+
+**[next-image-serve](https://github.com/MJavadSF/next-image-serve)**<br>
+A Next.js route handler that serves local images safely, with caching and streaming.
+
+<br clear="both">
+
+<details>
+<summary><b>Work history</b></summary>
+<br>
+
+| When | Role | Where |
 | --- | --- | --- |
-| **[got-api-engine](https://github.com/MJavadSF/got-api-engine)** | ![npm](https://img.shields.io/npm/v/got-api-engine?style=flat-square&color=023e8a) | Modular, framework-agnostic HTTP client built on `got` — auth, retry, logging, validation |
-| **[CacheCraft](https://github.com/MJavadSF/CacheCraft)** | ![npm](https://img.shields.io/npm/v/cache-craft-engine?style=flat-square&color=023e8a) | Client-side IndexedDB cache engine — LRU, TTL, stale-while-revalidate, encryption, tab sync |
-| **[Iran-Cities](https://github.com/MJavadSF/Iran-Cities)** | ![npm](https://img.shields.io/npm/v/@code-plate/iran-cities?style=flat-square&color=023e8a) | Structured dataset of Iran's provinces and cities for JavaScript and TypeScript |
-| **[network-guard-engine](https://github.com/MJavadSF/network-guard-engine)** | ![npm](https://img.shields.io/npm/v/network-guard-engine?style=flat-square&color=023e8a) | Network status monitoring with pluggable notification handlers |
-| **[next-image-serve](https://github.com/MJavadSF/next-image-serve)** | ![npm](https://img.shields.io/npm/v/@code-plate/next-image-serve?style=flat-square&color=023e8a) | Next.js App Router route handler for safely serving local images — ETag/304, LRU cache, streaming |
+| Mar 2025 to now | Front-end web developer | Fardap |
+| Sep 2023 to now | Mobile developer, React Native | Fardap |
+| May 2021 to Mar 2025 | Front-end chapter lead | Fardap |
+| Mar 2020 to May 2021 | Front-end web developer | Fardap |
+| Aug 2019 to Mar 2025 | Front-end chapter lead | Rayafaza |
+| Apr 2020 to Aug 2020 | Front-end developer | Basalam |
+| Mar 2019 to Aug 2019 | UI/UX designer | Rayafaza |
+| Sep 2017 to Mar 2019 | Front-end web developer | Rayafaza |
+| Jan 2018 to Jan 2024 | Freelance web developer | Self-employed |
+| Feb 2016 to Feb 2019 | Web designer, part-time | Pishro |
+| Mar 2015 to Feb 2016 | Web designer | Atra |
 
-## Experience
+Bachelor's degree in computer software engineering, Islamic Azad University, 2013 to 2017.
 
-| Period | Role | Where |
-| --- | --- | --- |
-| **Mar 2025 — present** | **Frontend Web Developer** | Fardap · React, Next.js, TypeScript |
-| **Sep 2023 — present** | Mobile Developer | Fardap · React Native, TypeScript |
-| **May 2021 — Mar 2025** | **Front-End Chapter Lead** | Fardap · React, Next.js, TypeScript, Tailwind CSS |
-| **Mar 2020 — May 2021** | Frontend Web Developer | Fardap · React, Next.js, TypeScript |
-| **Aug 2019 — Mar 2025** | Front-End Chapter Lead | Rayafaza Co. · Next.js, React, TypeScript, Sass, Less |
-| **Apr 2020 — Aug 2020** | Front-End Developer | Basalam · Next.js, React |
-| **Mar 2019 — Aug 2019** | UI/UX Designer | Rayafaza Co. · Photoshop, Illustrator |
-| **Sep 2017 — Mar 2019** | Frontend Web Developer | Rayafaza Co. · HTML5, CSS |
-| **Jan 2018 — Jan 2024** | Freelance Web Developer | Self-employed · HTML, CSS, JavaScript, WordPress |
-| **Feb 2016 — Feb 2019** | Web Designer (part-time) | Pishro · Web design, WordPress |
-| **Mar 2015 — Feb 2016** | Web Designer | Atra · Web design, WordPress |
+</details>
 
-## Selected projects
-
-| Project | Period | What it is |
-| --- | --- | --- |
-| **PSYA** | 2023 — present | Psychological screening and youth-assessment platform for psychologists, educators and healthcare professionals — front-end at Fardap |
-| **Resan** | 2021 — 2025 | Logistics and transportation management platform — shipment tracking, order management, real-time driver communication |
-| **Ayeh** | 2020 — 2025 | Fardap platform project |
-| **Basalam** | 2020 | Front-end of the Basalam web application, built with the design team |
-
-## Education & certification
-
-- **Islamic Azad University** — Bachelor's degree, Computer Software Engineering (2013–2017)
-- **Programming in C#** — SoloLearn certification (2017)
-
----
-
-<p align="center">
-  <b>Currently:</b> building front-end platforms at Fardap, and shipping Chapar in the open.<br>
-  <sub>Also building <a href="https://github.com/MJavadSF/mTask-app">mTask</a>, a cross-platform task manager.</sub>
-</p>
+<p><sub>Map data: boundaries from geoBoundaries and © OpenStreetMap contributors, coordinates from GeoNames.</sub></p>
